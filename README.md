@@ -2,13 +2,19 @@
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white "LinkedIn")](https://www.linkedin.com/in/vitor-cesarino/ "Visite meu LinkedIn")
 
-- 👨‍💻 Desenvolvedor
+- 👨‍💻 Desenvolvedor full-stack, estagiando na Genova AI
 - 📚 Estudante de Engenharia de Software
 - 🗣️ English Speaker
+- 🧗 Escalador
 - 🍚 Rice enjoyer
 
+## Coisas Legais
+
+- 📦 **[PlumCrate](https://github.com/VitorCesarinoMarchese/PlumCrate)**: gerenciador de mods de The Sims 4 pra Linux, em Rust.
+- 🧗 **[spray](https://github.com/tobyshooters/spray)**: app para criar boulders na spray wall, sou contribuidor.
+- 🖥️ **[L.A.R.P.](https://github.com/VitorCesarinoMarchese/larp)**: transmissão de tela via UDP em C++. Por enquanto só pra linux.
+- 💬 **[chat-terminal](https://github.com/VitorCesarinoMarchese/chat-terminal)**: chat no terminal, em Go e TypeScript.
+
 ## Rice
-<img width="1921" height="1081" alt="image" src="https://github.com/user-attachments/assets/d9c7d82f-7e3a-4022-bd5a-c7eae986c585" />
-<img width="1921" height="1081" alt="image" src="https://github.com/user-attachments/assets/c2bbd2f6-3103-470d-ad0a-a28d0c7fe066" />
-
-
+<img width="1921" height="1081" alt="Meu desktop Linux" src="https://github.com/user-attachments/assets/d9c7d82f-7e3a-4022-bd5a-c7eae986c585" />
+<img width="1921" height="1081" alt="Meu desktop Linux, segunda captura" src="https://github.com/user-attachments/assets/c2bbd2f6-3103-470d-ad0a-a28d0c7fe066" />
