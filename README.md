@@ -1,6 +1,7 @@
 # Oi, eu sou o Vitor 👋
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0e76a8?style=for-the-badge&logo=linkedin&logoColor=white "LinkedIn")](https://www.linkedin.com/in/vitor-cesarino/ "Visite meu LinkedIn")
+[![Portfólio](https://img.shields.io/badge/-Portf%C3%B3lio-53a8b2?style=for-the-badge "Portfólio")](https://www.vitorcesarinomarchese.site/ "Visite meu portfólio")
 
 - 👨‍💻 Desenvolvedor full-stack, estagiando na Genova AI
 - 📚 Estudante de Engenharia de Software
