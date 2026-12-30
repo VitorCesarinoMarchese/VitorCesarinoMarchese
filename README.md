@@ -13,7 +13,7 @@
 
 - 📦 **[PlumCrate](https://github.com/VitorCesarinoMarchese/PlumCrate)**: gerenciador de mods de The Sims 4 pra Linux, em Rust.
 - 🧗 **[spray](https://github.com/tobyshooters/spray)**: app para criar boulders na spray wall, sou contribuidor.
-- 🖥️ **[L.A.R.P.](https://github.com/VitorCesarinoMarchese/larp)**: transmissão de tela via UDP em C++. Por enquanto só pra linux.
+- ☁️ **[Cloudy](https://github.com/VitorCesarinoMarchese/cloudy)**: app pra compartilhar a tela com os amigos, em C++ e Rust. Por enquanto só pra Linux, mas o Windows tá vindo.
 - 💬 **[chat-terminal](https://github.com/VitorCesarinoMarchese/chat-terminal)**: chat no terminal, em Go e TypeScript.
 
 ## Rice
